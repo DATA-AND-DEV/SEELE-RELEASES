@@ -111,11 +111,10 @@ antes de aplicá-la. Você não precisa voltar aqui.
 
 **Durante a migração, cada versão sai em duas casas:**
 `DATA-AND-DEV/SEELE-RELEASES`, que é esta, e `DATA-AND-DEV/SEELE`, que era onde
-as versões moravam antes. O endereço de
-atualização é gravado dentro do app no dia em que ele foi instalado, então quem
-instalou o SEELE antes da mudança ainda olha para a casa antiga — e a atualização
-que muda esse endereço tem de chegar por ela. Enquanto isso durar, as duas
-recebem tudo.
+as versões moravam antes. O endereço de atualização é gravado dentro do app no
+dia em que ele foi instalado, então quem instalou o SEELE antes da mudança ainda
+olha para a casa antiga — e a atualização que muda esse endereço tem de chegar
+por ela. Enquanto isso durar, as duas recebem tudo.
 
 Se você está instalando agora, isso não muda nada para você.
 
