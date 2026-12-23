@@ -2,15 +2,32 @@
 
 **Voz, vídeo e texto auto-hospedados. O servidor é seu.**
 
-Você sobe um servidor na sua máquina. Seus amigos conectam nele. Não existe
-serviço no meio e não existe cadastro em lugar nenhum: quem hospeda decide quem
-entra, e a conversa não passa por ninguém.
+Você sobe um servidor na sua máquina. Seus amigos conectam nele, e quem hospeda
+decide quem entra. Dá para usar sem criar conta. A conta é opcional, e um serviço
+nosso só ajuda os computadores a se acharem.
 
 **Este repositório guarda os pacotes, e só eles.** Não há código aqui. Ele existe
 para que os arquivos que o SEELE baixa — e que você baixa — fiquem públicos,
 mesmo quando o código não estiver. Isso é seguro por construção: cada pacote é
 assinado, e a chave que confere a assinatura mora dentro do app. **Quem hospeda
 os arquivos não precisa ser confiável**; quem tem a chave, sim.
+
+---
+
+## Para quem é
+
+**O SEELE é feito para adultos e grupos privados. Não é recomendado para menores
+de 18 anos.**
+
+- **Só entra quem é chamado.** Não existe lista, busca nem recomendação de
+  servidores: a pessoa precisa do convite, do nome ou do endereço.
+- **Quem hospeda manda no servidor dele:** aprova quem entra, dá e tira
+  permissões, apaga mensagens, expulsa e bane. Nós não vemos o que se conversa
+  ali e não conseguimos apagar nada de lá.
+- **É proibido** usar o SEELE para explorar, aliciar ou expor crianças e
+  adolescentes, ameaçar pessoas ou cometer qualquer crime.
+- **Viu alguém em perigo?** Ligue 190. Violência contra criança ou adolescente:
+  Disque 100.
 
 ---
 
